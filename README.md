@@ -431,7 +431,7 @@ The current goal is to develop the automated diagnosis, repair, and verification
 
 License
 
-See the repository for the current license information.
+License not yet decided.
 
 Author
 
